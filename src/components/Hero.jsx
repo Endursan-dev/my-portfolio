@@ -26,14 +26,15 @@ function Hero() {
           </h1>
 
           <h2>
-            Computer Science Student &amp; Aspiring Software Developer
-          </h2>
+  Aspiring Full-Stack Developer
+</h2>
 
-          <p className="hero-description">
-            I am a Computer Science student interested in software
-            development, web technologies, and building practical
-            applications that solve real-world problems.
-          </p>
+<p className="hero-description">
+  I am a Computer Science student who builds web
+  applications using React, Python, Django, and PostgreSQL.
+  I enjoy solving problems and turning ideas into useful
+  software.
+</p>
 
           <div className="hero-buttons">
 

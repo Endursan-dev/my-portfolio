@@ -5,18 +5,14 @@
 
 :root {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
-
   color: #f8fafc;
   background: #080d19;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-
-  /* Improve text readability */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  /* Consistent color scheme */
   color-scheme: dark;
 }
 
@@ -100,11 +96,25 @@ p {
    ACCESSIBILITY
 ===================================== */
 
-/* Visible keyboard focus */
-
 :focus-visible {
   outline: 3px solid #22d3ee;
   outline-offset: 4px;
+}
+
+/* Prevent form controls from shrinking on mobile */
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+/* Improve text selection visibility */
+
+::selection {
+  color: #080d19;
+  background: #38bdf8;
 }
 
 /* Respect reduced-motion preferences */

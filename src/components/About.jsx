@@ -29,23 +29,21 @@ function About() {
               Hello! I'm <span>Endursan Feyisa</span>
             </h3>
 
-            <p>
-              I am a Computer Science student interested in
-              software development and modern web technologies.
-            </p>
+           <p>
+  I am a Computer Science student at Ambo University
+  with an interest in software development.
+</p>
 
-            <p>
-              I enjoy learning programming, building applications,
-              solving technical problems, and exploring technologies
-              that make everyday tasks easier.
-            </p>
+<p>
+  I build web applications using React, Python,
+  Django, and PostgreSQL. I enjoy learning new
+  technologies and solving programming problems.
+</p>
 
-            <p>
-              My goal is to improve my technical skills, gain
-              practical experience, and develop useful software
-              applications.
-            </p>
-
+<p>
+  My goal is to gain practical experience, improve
+  my skills, and build software that helps people.
+</p>
             <a
               href="#contact"
               className="about-button"

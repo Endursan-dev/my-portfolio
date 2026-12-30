@@ -5,7 +5,7 @@ const projects = [
     title: 'Campus Attendance Management System',
     category: 'Full-Stack Web Application',
     description:
-      'A web application for managing student attendance, lecturer activities, courses, and attendance reports.',
+      'A web application that helps universities manage students, courses, lecturers, and attendance records.',
     technologies: ['React', 'Django', 'DRF', 'PostgreSQL'],
     status: 'Developed Project'
   },
@@ -14,7 +14,7 @@ const projects = [
     title: 'Payment Verification and Fraud Detection',
     category: 'Final Year Project',
     description:
-      'A proposed system for verifying digital payment submissions and helping identify suspicious transactions.',
+      'A proposed system that checks digital payment submissions and helps identify suspicious transactions.',
     technologies: ['Python', 'React', 'Database'],
     status: 'Academic Project'
   },
@@ -23,7 +23,7 @@ const projects = [
     title: 'Bank Appointment and Queue System',
     category: 'Web Application',
     description:
-      'A proposed digital queue system that helps bank customers obtain service numbers and manage waiting queues.',
+      'A proposed system that lets bank customers request service numbers and manage their waiting time.',
     technologies: ['React', 'Python', 'Database'],
     status: 'Academic Project'
   },
@@ -32,7 +32,7 @@ const projects = [
     title: 'Waliso Delivery Management System',
     category: 'Web Application',
     description:
-      'A proposed delivery platform for managing customer orders, payment procedures, deliveries, and complaints.',
+      'A proposed website for managing customer orders, payments, deliveries, and complaints.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Database'],
     status: 'Academic Project'
   }
