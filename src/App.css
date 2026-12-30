@@ -1623,3 +1623,85 @@ body,
 .footer-bottom p {
   color: #94a3b8;
 }
+
+/* =========================================
+   21. FINAL ACCESSIBILITY CORRECTIONS
+========================================= */
+
+/* Improve contrast of secondary text */
+.hero-note,
+.hero-bottom,
+.project-footer,
+.footer-bottom p,
+.image-caption p,
+.contact-detail p,
+.education-info p,
+.about-card p {
+  color: #a8b5c8;
+}
+
+/* Improve small text readability */
+.hero-badge,
+.image-caption p,
+.hero-bottom,
+.project-status,
+.project-category,
+.project-technologies span,
+.project-footer,
+.education-level,
+.contact-form label,
+.contact-socials a,
+.footer-links a,
+.footer-social a,
+.footer-bottom p,
+.footer-bottom a {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Ensure navigation links are easy to tap */
+.nav-links a {
+  min-height: 44px;
+  padding: 8px;
+}
+
+/* Ensure mobile menu button is large enough */
+.menu-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+}
+
+/* Ensure contact form controls are accessible */
+.contact-form input,
+.contact-form textarea {
+  min-height: 44px;
+  font-size: 16px;
+}
+
+/* Make footer links easier to tap */
+.footer-links a,
+.footer-social a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Make keyboard focus more visible */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 3px;
+}
+
+/* Prevent text from overflowing on small screens */
+.project-content h3,
+.project-content p,
+.contact-description,
+.education-info p {
+  overflow-wrap: anywhere;
+}
+
