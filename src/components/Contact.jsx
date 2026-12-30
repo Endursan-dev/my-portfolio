@@ -33,11 +33,19 @@ function Contact() {
       title: formData.subject,
       message: formData.message,
     };
-
-    try {
-      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
 const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
 const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+console.log('EmailJS configuration check:', {
+  serviceIdExists: Boolean(serviceId),
+  templateIdExists: Boolean(templateId),
+  publicKeyExists: Boolean(publicKey),
+});
+    try {
+      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+       const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+        const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
 console.log('EmailJS configuration check:', {
   serviceIdExists: Boolean(serviceId),
