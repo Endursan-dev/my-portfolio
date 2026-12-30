@@ -1,27 +1,154 @@
 
+/* =====================================
+   GLOBAL ROOT SETTINGS
+===================================== */
+
 :root {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
+
   color: #f8fafc;
   background: #080d19;
+
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+
+  /* Improve text readability */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Consistent color scheme */
+  color-scheme: dark;
 }
 
-* {
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: #f8fafc;
+  background: #080d19;
+
+  overflow-x: hidden;
 }
+
+/* =====================================
+   ROOT APPLICATION
+===================================== */
 
 #root {
   width: 100%;
   min-height: 100vh;
 }
 
-img {
+/* =====================================
+   IMAGES AND MEDIA
+===================================== */
+
+img,
+picture,
+video,
+canvas,
+svg {
   max-width: 100%;
+}
+
+img {
+  display: block;
+  height: auto;
+}
+
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+p {
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+/* Visible keyboard focus */
+
+:focus-visible {
+  outline: 3px solid #22d3ee;
+  outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  p {
+    line-height: 1.65;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
+
+@media (max-width: 480px) {
+  body {
+    min-width: 320px;
+    font-size: 16px;
+  }
+
+  h1 {
+    line-height: 1.2;
+  }
+
+  h2 {
+    line-height: 1.25;
+  }
 }

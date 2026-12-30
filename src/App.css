@@ -1518,3 +1518,108 @@ body,
   max-width: 100%;
   overflow-x: clip;
 }
+
+/* =========================================
+   20. UX ACCESSIBILITY IMPROVEMENTS
+========================================= */
+
+/* Minimum readable text size */
+
+.hero-badge,
+.image-caption p,
+.hero-bottom,
+.project-status,
+.project-category,
+.project-technologies span,
+.project-footer,
+.education-level,
+.contact-form label,
+.contact-socials a,
+.footer-links a,
+.footer-social a,
+.footer-bottom p,
+.footer-bottom a {
+  font-size: 12px;
+}
+
+/* Improve navigation tap targets */
+
+.nav-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links .nav-contact {
+  min-height: 44px;
+}
+
+/* Mobile navigation links */
+
+@media (max-width: 768px) {
+  .nav-links li a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+  }
+
+  .menu-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+  }
+}
+
+/* Improve footer links */
+
+.footer-links a,
+.footer-social a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+}
+
+/* Improve contact social links */
+
+.contact-socials a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 10px;
+}
+
+/* Improve contact form controls */
+
+.contact-form input,
+.contact-form textarea {
+  font-size: 14px;
+}
+
+.contact-form input {
+  min-height: 44px;
+}
+
+.contact-form button {
+  min-height: 44px;
+}
+
+/* Improve keyboard focus visibility */
+
+.nav-links a:focus-visible,
+.footer a:focus-visible,
+.contact-form button:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 4px;
+}
+
+/* Improve readability of secondary text */
+
+.hero-bottom,
+.project-footer,
+.footer-bottom p {
+  color: #94a3b8;
+}
