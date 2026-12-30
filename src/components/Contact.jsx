@@ -35,12 +35,22 @@ function Contact() {
     };
 
     try {
-      await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        templateParams,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
-      );
+      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+console.log('EmailJS configuration check:', {
+  serviceIdExists: Boolean(serviceId),
+  templateIdExists: Boolean(templateId),
+  publicKeyExists: Boolean(publicKey),
+});
+
+await emailjs.send(
+  serviceId,
+  templateId,
+  templateParams,
+  publicKey
+);
 
       setStatus('Message sent successfully! Thank you for contacting me.');
 
