@@ -1,25 +1,26 @@
 
 function About() {
   return (
-    <section className="about-section" id="about">
-
+    <section
+      className="about-section"
+      id="about"
+      aria-labelledby="about-heading"
+    >
       <div className="section-container">
 
-        {/* Section Heading */}
         <div className="section-heading">
           <span className="section-label">GET TO KNOW ME</span>
 
-          <h2>
+          <h2 id="about-heading">
             About <span>Me</span>
           </h2>
 
           <p>
-            Discover my background, interests, and journey
+            Learn about my background, interests, and journey
             in Computer Science.
           </p>
         </div>
 
-        {/* About Content */}
         <div className="about-content">
 
           <div className="about-text">
@@ -29,36 +30,36 @@ function About() {
             </h3>
 
             <p>
-              I am a Computer Science student with a strong
-              interest in software development and modern
-              web technologies.
+              I am a Computer Science student interested in
+              software development and modern web technologies.
             </p>
 
             <p>
-              I enjoy learning programming, developing
-              applications, solving technical problems,
-              and exploring new technologies that can
-              make everyday activities easier.
+              I enjoy learning programming, building applications,
+              solving technical problems, and exploring technologies
+              that make everyday tasks easier.
             </p>
 
             <p>
-              My goal is to continuously improve my
-              technical knowledge, gain practical
-              experience, and grow into a professional
-              software developer.
+              My goal is to improve my technical skills, gain
+              practical experience, and develop useful software
+              applications.
             </p>
 
-            <a href="#contact" className="about-button">
-              Let's Work Together <span>↗</span>
+            <a
+              href="#contact"
+              className="about-button"
+              aria-label="Go to the contact section to get in touch"
+            >
+              Let's Work Together <span aria-hidden="true">↗</span>
             </a>
 
           </div>
 
-          {/* Personal Information */}
           <div className="about-details">
 
             <div className="about-card">
-              <span className="about-icon">🎓</span>
+              <span className="about-icon" aria-hidden="true">🎓</span>
 
               <div>
                 <h4>Education</h4>
@@ -67,7 +68,7 @@ function About() {
             </div>
 
             <div className="about-card">
-              <span className="about-icon">💻</span>
+              <span className="about-icon" aria-hidden="true">💻</span>
 
               <div>
                 <h4>Professional Interest</h4>
@@ -76,7 +77,7 @@ function About() {
             </div>
 
             <div className="about-card">
-              <span className="about-icon">🌐</span>
+              <span className="about-icon" aria-hidden="true">🌐</span>
 
               <div>
                 <h4>Area of Interest</h4>
@@ -85,7 +86,7 @@ function About() {
             </div>
 
             <div className="about-card">
-              <span className="about-icon">📍</span>
+              <span className="about-icon" aria-hidden="true">📍</span>
 
               <div>
                 <h4>Location</h4>
@@ -98,7 +99,6 @@ function About() {
         </div>
 
       </div>
-
     </section>
   );
 }

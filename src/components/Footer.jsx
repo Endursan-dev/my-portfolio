@@ -1,3 +1,4 @@
+
 function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -7,8 +8,13 @@ function Footer() {
 
         <div className="footer-content">
 
+          {/* Brand */}
           <div className="footer-brand">
-            <a href="#home" className="footer-logo">
+            <a
+              href="#home"
+              className="footer-logo"
+              aria-label="Endursan Feyisa - Back to Home"
+            >
               EF<span>.</span>
             </a>
 
@@ -20,7 +26,8 @@ function Footer() {
             </p>
           </div>
 
-          <div className="footer-links">
+          {/* Quick Links */}
+          <nav className="footer-links" aria-label="Footer navigation">
             <h3>Quick Links</h3>
 
             <a href="#home">Home</a>
@@ -29,25 +36,19 @@ function Footer() {
             <a href="#projects">Projects</a>
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
-          </div>
+          </nav>
 
+          {/* Social Links */}
           <div className="footer-social">
             <h3>Connect With Me</h3>
 
             <a
-              href="https://github.com/"
+              href="https://github.com/Endursan-dev"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
+              aria-label="Visit my GitHub profile"
             >
               GitHub ↗
-            </a>
-
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
             </a>
 
             <a href="#contact">
@@ -57,13 +58,16 @@ function Footer() {
 
         </div>
 
+        {/* Copyright */}
         <div className="footer-bottom">
           <p>
             © {currentYear} Endursan Feyisa.
             All Rights Reserved.
           </p>
 
-          <a href="#home">Back to Top ↑</a>
+          <a href="#home">
+            Back to Top ↑
+          </a>
         </div>
 
       </div>

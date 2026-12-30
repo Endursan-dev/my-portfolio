@@ -5,7 +5,7 @@ const projects = [
     title: 'Campus Attendance Management System',
     category: 'Full-Stack Web Application',
     description:
-      'A web-based system designed to manage student attendance, lecturer activities, courses, and attendance reports.',
+      'A web application for managing student attendance, lecturer activities, courses, and attendance reports.',
     technologies: ['React', 'Django', 'DRF', 'PostgreSQL'],
     status: 'Developed Project'
   },
@@ -14,7 +14,7 @@ const projects = [
     title: 'Payment Verification and Fraud Detection',
     category: 'Final Year Project',
     description:
-      'A proposed system for verifying digital payment submissions and supporting the identification of suspicious transactions.',
+      'A proposed system for verifying digital payment submissions and helping identify suspicious transactions.',
     technologies: ['Python', 'React', 'Database'],
     status: 'Academic Project'
   },
@@ -23,7 +23,7 @@ const projects = [
     title: 'Bank Appointment and Queue System',
     category: 'Web Application',
     description:
-      'A proposed digital queue management system that helps bank customers obtain service numbers and manage waiting queues.',
+      'A proposed digital queue system that helps bank customers obtain service numbers and manage waiting queues.',
     technologies: ['React', 'Python', 'Database'],
     status: 'Academic Project'
   },
@@ -32,7 +32,7 @@ const projects = [
     title: 'Waliso Delivery Management System',
     category: 'Web Application',
     description:
-      'A proposed delivery management platform for organizing customer orders, payment procedures, delivery processes, and complaints.',
+      'A proposed delivery platform for managing customer orders, payment procedures, deliveries, and complaints.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Database'],
     status: 'Academic Project'
   }
@@ -40,8 +40,11 @@ const projects = [
 
 function Projects() {
   return (
-    <section className="projects-section" id="projects">
-
+    <section
+      className="projects-section"
+      id="projects"
+      aria-labelledby="projects-heading"
+    >
       <div className="section-container">
 
         <div className="section-heading">
@@ -49,13 +52,13 @@ function Projects() {
             MY DEVELOPMENT WORK
           </span>
 
-          <h2>
+          <h2 id="projects-heading">
             Featured <span>Projects</span>
           </h2>
 
           <p>
-            Some of my software development work and
-            academic project experiences.
+            Explore my software development work and
+            academic projects.
           </p>
         </div>
 
@@ -65,6 +68,7 @@ function Projects() {
             <article
               className="project-card"
               key={project.number}
+              aria-labelledby={`project-title-${project.number}`}
             >
 
               <div className="project-top">
@@ -83,11 +87,16 @@ function Projects() {
                   {project.category}
                 </span>
 
-                <h3>{project.title}</h3>
+                <h3 id={`project-title-${project.number}`}>
+                  {project.title}
+                </h3>
 
                 <p>{project.description}</p>
 
-                <div className="project-technologies">
+                <div
+                  className="project-technologies"
+                  aria-label={`Technologies used or planned for ${project.title}`}
+                >
                   {project.technologies.map((technology) => (
                     <span key={technology}>
                       {technology}
@@ -99,7 +108,9 @@ function Projects() {
 
               <div className="project-footer">
                 <span>PROJECT {project.number}</span>
-                <span className="project-arrow">↗</span>
+                <span className="project-arrow" aria-hidden="true">
+                  ↗
+                </span>
               </div>
 
             </article>
@@ -108,7 +119,6 @@ function Projects() {
         </div>
 
       </div>
-
     </section>
   );
 }
